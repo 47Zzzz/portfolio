@@ -1,0 +1,32 @@
+/* 1. 全域設定 */
+html {
+    scroll-behavior: smooth;
+    background-color: #fffcf2; 
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* 強制設定字體顏色，解決看不清楚的問題 */
+    color: #433d3c; 
+}
+
+/* 2. 讓標題更有份量 */
+h1, h2, h3 {
+    color: #2d2a29 !important; /* 使用更深的深咖啡色 */
+    font-weight: 800 !important;
+}
+
+/* 3. 奶油色風的卡片陰影 */
+.group {
+    background-color: #f5f1e3 !important; /* 使用燕麥色 */
+    box-shadow: 0 10px 30px -10px rgba(196, 164, 132, 0.2);
+    border: 1px solid rgba(196, 164, 132, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* 4. 圖片優化 */
+img, .bg-cover {
+    filter: sepia(5%) brightness(102%);
+    border-radius: 1rem;
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>陳品瑄 Pin-Hsuan | 個人作品集</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#b08968",      
+                        "background-light": "#fffcf2", 
+                        "surface": "#f5f1e3",      
+                        "text-main": "#2d2a29",    
+                        "text-sub": "#5f5854"      
+                    },
+                    fontFamily: {
+                        "display": ["'Noto Sans TC'", "Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Noto Sans TC', 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+
+<body class="bg-background-light text-text-main font-display selection:bg-primary/30">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        
+        <header class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 backdrop-blur-md">
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
+                <div class="flex items-center gap-3">
+                    <img src="image/neko.png" alt="Icon" class="h-10 w-10 object-contain">
+                    <span class="text-xl font-black tracking-tight text-text-main">Pin-Hsuan.</span>
+                </div>
+                <nav class="hidden md:flex items-center gap-8 text-text-main">
+                    <a class="text-sm font-bold hover:text-primary transition-colors" href="#about">關於我</a>
+                    <a class="text-sm font-bold hover:text-primary transition-colors" href="#portfolio">作品集</a>
+                    <a class="text-sm font-bold hover:text-primary transition-colors" href="#contact">聯絡我</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="flex-1">
+            <section class="mx-auto max-w-7xl px-6 py-16 lg:px-10 lg:py-24">
+                <div class="grid items-center gap-12 lg:grid-cols-2">
+                    <div class="flex flex-col gap-6">
+                        <div class="inline-flex w-fit items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-black uppercase tracking-wider text-primary border border-primary/20">
+                            世新資傳 | 影音後製 | 網頁開發 | 企劃發想
+                        </div>
+                        <h1 class="text-5xl font-black leading-[1.1] tracking-tight text-text-main lg:text-7xl">
+                            我是<br> 陳品瑄
+                        </h1>
+                        <p class="max-w-[540px] text-lg leading-relaxed text-text-sub font-bold">
+                            就讀於世新大學，喜歡狗狗貓貓，熱衷於關注網路時事。
+                        </p>
+                        <div class="flex flex-wrap gap-4 pt-4">
+                            <a class="flex items-center justify-center rounded-xl bg-primary px-8 py-4 text-base font-black text-white shadow-lg shadow-primary/25 hover:translate-y-[-2px] transition-all" href="#portfolio">
+                                查看我的作品
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="aspect-square overflow-hidden rounded-[3rem] bg-surface shadow-2xl border-4 border-white">
+                            <div class="h-full w-full bg-cover bg-center" style="background-image: url('image/me.jpg'); background-color: #f5f1e3;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-surface py-24" id="about">
+                <div class="mx-auto max-w-7xl px-6 lg:px-10 text-center">
+                    <h2 class="text-3xl font-black tracking-tight text-text-main lg:text-4xl">關於我</h2>
+                    <div class="mx-auto mt-4 h-1.5 w-12 rounded-full bg-primary"></div>
+                    <p class="mt-8 max-w-2xl mx-auto text-lg text-text-sub font-bold leading-loose">
+                        目前就讀於世新資傳，可以叫我瑄。我擅長將 AI 工具結合課程所學，使用 HTML/CSS 構建網頁、進行企劃發想與簡報提案，並能熟練操作 Youtube 後台與使用 Premiere 完成影音剪輯。
+                    </p>
+                </div>
+            </section>
+
+            <section class="py-24" id="certifications">
+                <div class="mx-auto max-w-7xl px-6 lg:px-10 text-center">
+                    <h2 class="text-3xl font-black tracking-tight text-text-main lg:text-4xl">專業證照與技能證明</h2>
+                    <div class="mx-auto mt-4 h-1.5 w-12 rounded-full bg-primary mb-12"></div>
+                    
+                    <div class="grid gap-8 md:grid-cols-2 max-w-5xl mx-auto">
+                        <div class="group flex flex-col rounded-3xl bg-surface overflow-hidden shadow-sm border border-primary/10 transition-all hover:shadow-xl hover:translate-y-[-4px]">
+                            <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-primary/5">
+                                <img src="image/gemini.png" alt="Gemini證照" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="p-8 text-left">
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># 專業認證</span>
+                                </div>
+                                <h3 class="text-2xl font-black mb-3 text-text-main">Gemini 證照</h3>
+                                <p class="text-sm text-text-sub font-bold leading-relaxed">
+                                    具備有效應用gemini懂得如何下指令。
+                                </p>
+                            </div>
+                        </div>
+                       <div class="group flex flex-col rounded-3xl bg-surface overflow-hidden shadow-sm border border-primary/10 transition-all hover:shadow-xl hover:translate-y-[-4px]">
+    <div class="relative aspect-[4/3] w-full overflow-hidden border-b border-primary/5 cursor-zoom-in" onclick="openToiceModal(this)">
+        <img src="image/toice.jpg" alt="TOEIC 證明" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+        <div class="absolute inset-0 flex items-center justify-center bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity">
+            <span class="text-white font-black text-xs bg-black/20 px-2 py-1 rounded">點擊放大檢視</span>
+        </div>
+    </div>
+    <div class="p-8 text-left">
+        <div class="flex flex-wrap gap-2 mb-4">
+            <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># 專業認證</span>
+        </div>
+        <h3 class="text-2xl font-black mb-3 text-text-main">TOEIC證明</h3>
+        <p class="text-sm text-text-sub font-bold leading-relaxed">
+            具備基礎英文能力證明。(考試時間2025.11)
+        </p>
+    </div>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-24 bg-surface" id="portfolio">
+                <div class="mx-auto max-w-7xl px-6 lg:px-10 text-center">
+                    <h2 class="text-3xl font-black tracking-tight text-text-main lg:text-4xl">校內作品集</h2>
+                    <div class="mx-auto mt-4 h-1.5 w-12 rounded-full bg-primary mb-12"></div>
+
+                    <div class="flex flex-col gap-12 max-w-4xl mx-auto">
+                        <div class="group rounded-3xl bg-background-light overflow-hidden shadow-sm border border-primary/10 transition-all hover:shadow-xl hover:translate-y-[-4px]">
+                            <a href="https://www.youtube.com/watch?v=Koh9oscQ-lw" target="_blank" class="block relative aspect-video w-full overflow-hidden">
+                                <img src="image/cover1.jpg" alt="Premiere作品" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                                <div class="absolute inset-0 flex items-center justify-center bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity">
+                                    <span class="text-white font-black">點擊觀看影片</span>
+                                </div>
+                            </a>
+                            <div class="p-8 text-left">
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># 影像拍攝</span>
+                                    <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># 後製剪輯</span>
+                                </div>
+                                <h3 class="text-2xl font-black mb-3 text-text-main">Premiere 影音作品</h3>
+                                <p class="text-sm text-text-sub font-bold leading-relaxed">
+                                    獨立使用 Premiere 製作，包含畫面剪輯、調色與敘事節奏控制。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="group rounded-3xl bg-background-light overflow-hidden shadow-sm border border-primary/10 transition-all hover:shadow-xl hover:translate-y-[-4px]">
+                            <div class="relative aspect-video w-full overflow-hidden">
+                                <img src="image/ppt.jpg" alt="南投農會企劃" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="p-8 text-left">
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># 企劃發想</span>
+                                    <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># PPT 簡報製作</span>
+                                </div>
+                                <h3 class="text-2xl font-black mb-3 text-text-main">專案企劃課 南投農會跨年活動提案</h3>
+                                <p class="text-sm text-text-sub font-bold leading-relaxed mb-6">
+                                    針對南投縣農會於台北信義區舉辦之跨年活動進行整體視覺與模擬示意圖及最終簡報製作。
+                                </p>
+                                <a href="都會山釀.pdf" target="_blank" class="text-primary font-black">查看作品集 PDF</a>
+                            </div>
+                        </div>
+
+                        <div class="group rounded-3xl bg-background-light overflow-hidden shadow-sm border border-primary/10 transition-all hover:shadow-xl hover:translate-y-[-4px]">
+                            <div class="relative aspect-video w-full overflow-hidden">
+                                <img src="image/design.jpg" alt="數位設計作品" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            </div>
+                            <div class="p-8 text-left">
+                                <div class="flex flex-wrap gap-2 mb-4">
+                                    <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># 數位設計</span>
+                                    <span class="px-3 py-1 bg-primary/10 text-primary text-xs font-black rounded-full border border-primary/20"># Procreate</span>
+                                </div>
+                                <h3 class="text-2xl font-black mb-3 text-text-main">數位設計作品</h3>
+                                <p class="text-sm text-text-sub font-bold leading-relaxed mb-6">
+                                    圖傳系課堂作品。運用 Procreate 進行繪圖設計，配合主題推廣戒菸意識。
+                                </p>
+                                <a href="https://www.canva.com/design/DAG3jYAGpxY/TyuVcDWVSm6w5uRI-VipFw/edit" target="_blank" class="inline-flex items-center text-primary font-black text-sm hover:underline">
+                                    點擊查看設計過程 <span class="material-symbols-outlined ml-1 text-sm"></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-24" id="contact">
+                <div class="mx-auto max-w-7xl px-6 lg:px-10 text-center">
+                    <h2 class="text-3xl font-black tracking-tight text-text-main lg:text-4xl">聯絡我</h2>
+                    <div class="mx-auto mt-4 h-1.5 w-12 rounded-full bg-primary mb-12"></div>
+                    
+                    <div class="mx-auto max-w-4xl rounded-[2rem] bg-surface p-8 md:p-12 shadow-sm border border-primary/10">
+                        <div class="grid gap-8 md:grid-cols-2">
+                            <div class="flex flex-col items-center p-6 rounded-2xl bg-background-light/50">
+                                <h4 class="font-black text-text-main mb-2">電子郵件</h4>
+                                <p class="text-text-sub font-bold text-sm">A111070025@mail.shu.edu.tw</p>
+                                <p class="text-text-sub font-bold text-sm">AP12041211@gmail.com</p>
+                            </div>
+                            <div class="flex flex-col items-center p-6 rounded-2xl bg-background-light/50">
+                                <h4 class="font-black text-text-main mb-2">社群與電話</h4>
+                                <p class="text-text-sub font-bold text-sm">電話：0909-121-173</p>
+                                <p class="text-text-sub font-bold text-sm">IG：oooxiixi</p>
+                            </div>
+                        </div>
+                        <div class="mt-12 text-center">
+                            <p class="text-text-main font-black text-xl italic">“ 謝謝您的觀看 希望有機會進貴公司學習！”</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="border-t border-primary/10 bg-surface py-12 text-center">
+            <p class="text-sm font-black text-text-sub">© 2026 Pin-Hsuan Chen. </p>
+        </footer>
+    </div>
+
+    <div id="toice-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 p-4" onclick="this.classList.add('hidden'); document.body.style.overflow='';">
+    <img id="toice-img" src="" alt="TOEIC 放大圖" class="max-h-full max-w-full rounded-lg shadow-2xl">
+    <button class="absolute top-6 right-6 text-white text-4xl">&times;</button>
+</div>
+
+<script>
+    function openToiceModal(element) {
+        const imgSrc = element.querySelector('img').src;
+        const modal = document.getElementById('toice-modal');
+        const modalImg = document.getElementById('toice-img');
+        modalImg.src = imgSrc;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden'; // 鎖定頁面捲動
+    }
+</script>
+</body>
+</html>
